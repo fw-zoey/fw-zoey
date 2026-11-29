@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Be polite to all, but intimate with few."*  
-> &nbsp;&nbsp;— Thomas Jefferson
+> 💬 *"To lose your temper is only useful once a year."*  
+> &nbsp;&nbsp;— Colin R. Davis
 <!-- /QUOTE -->
