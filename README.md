@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"To lose your temper is only useful once a year."*  
-> &nbsp;&nbsp;— Colin R. Davis
+> 💬 *"To forgive means pardoning the unpardonable."*  
+> &nbsp;&nbsp;— Gilbert Chesterton
 <!-- /QUOTE -->
