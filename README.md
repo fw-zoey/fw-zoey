@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"To forgive means pardoning the unpardonable."*  
-> &nbsp;&nbsp;— Gilbert Chesterton
+> 💬 *"A golden cage is still just a cage."*  
+> &nbsp;&nbsp;— Anita Krizzan
 <!-- /QUOTE -->
