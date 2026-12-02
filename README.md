@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"A golden cage is still just a cage."*  
-> &nbsp;&nbsp;— Anita Krizzan
+> 💬 *"I admire those who do good and expect nothing in return."*  
+> &nbsp;&nbsp;— Roy T. Bennett
 <!-- /QUOTE -->
