@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"I admire those who do good and expect nothing in return."*  
-> &nbsp;&nbsp;— Roy T. Bennett
+> 💬 *"What would life be if we had no courage to attempt anything?"*  
+> &nbsp;&nbsp;— Vincent van Gogh
 <!-- /QUOTE -->
