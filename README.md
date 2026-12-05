@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"What would life be if we had no courage to attempt anything?"*  
-> &nbsp;&nbsp;— Vincent van Gogh
+> 💬 *"Take the high road; it's far less crowded."*  
+> &nbsp;&nbsp;— Warren Buffett
 <!-- /QUOTE -->
