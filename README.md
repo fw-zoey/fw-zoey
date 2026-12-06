@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Take the high road; it's far less crowded."*  
-> &nbsp;&nbsp;— Warren Buffett
+> 💬 *"Actions are the seeds of fate. Deeds grow into destiny."*  
+> &nbsp;&nbsp;— Harry S. Truman
 <!-- /QUOTE -->
