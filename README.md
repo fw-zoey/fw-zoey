@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Actions are the seeds of fate. Deeds grow into destiny."*  
-> &nbsp;&nbsp;— Harry S. Truman
+> 💬 *"Don't let them drag you down by rumors. Just go with what you believe in."*  
+> &nbsp;&nbsp;— Michael Jordan
 <!-- /QUOTE -->
