@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Don't let them drag you down by rumors. Just go with what you believe in."*  
-> &nbsp;&nbsp;— Michael Jordan
+> 💬 *"Get busy living, or get busy dying."*  
+> &nbsp;&nbsp;— Stephen King
 <!-- /QUOTE -->
