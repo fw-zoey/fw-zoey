@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"If fear is too strong, the genius is suppressed."*  
-> &nbsp;&nbsp;— Robert Kiyosaki
+> 💬 *"Change begets change. Nothing propagates so fast."*  
+> &nbsp;&nbsp;— Charles Dickens
 <!-- /QUOTE -->
