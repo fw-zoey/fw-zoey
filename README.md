@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Change begets change. Nothing propagates so fast."*  
-> &nbsp;&nbsp;— Charles Dickens
+> 💬 *"Look to the beauty of this day, miracles are all around you."*  
+> &nbsp;&nbsp;— Mary Engelbreit
 <!-- /QUOTE -->
