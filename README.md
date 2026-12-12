@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Look to the beauty of this day, miracles are all around you."*  
-> &nbsp;&nbsp;— Mary Engelbreit
+> 💬 *"Do not regret the past. Look to the future."*  
+> &nbsp;&nbsp;— Soyen Shaku
 <!-- /QUOTE -->
