@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Do not regret the past. Look to the future."*  
-> &nbsp;&nbsp;— Soyen Shaku
+> 💬 *"The sun shines upon good and bad alike."*  
+> &nbsp;&nbsp;— Hans Christian Andersen
 <!-- /QUOTE -->
