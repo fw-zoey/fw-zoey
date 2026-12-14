@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"The sun shines upon good and bad alike."*  
-> &nbsp;&nbsp;— Hans Christian Andersen
+> 💬 *"One must be deeply aware of the impermanence of the world."*  
+> &nbsp;&nbsp;— Dogen
 <!-- /QUOTE -->
