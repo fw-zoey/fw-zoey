@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"One must be deeply aware of the impermanence of the world."*  
-> &nbsp;&nbsp;— Dogen
+> 💬 *"The only thing worse than being blind is having sight but no vision."*  
+> &nbsp;&nbsp;— Helen Keller
 <!-- /QUOTE -->
