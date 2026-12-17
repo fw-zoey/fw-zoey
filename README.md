@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Avoiding danger is no safer in the long run than exposure."*  
-> &nbsp;&nbsp;— Helen Keller
+> 💬 *"The more reasons you have for achieving your goal, the more determined you will become."*  
+> &nbsp;&nbsp;— Brian Tracy
 <!-- /QUOTE -->
