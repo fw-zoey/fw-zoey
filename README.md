@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"The more reasons you have for achieving your goal, the more determined you will become."*  
-> &nbsp;&nbsp;— Brian Tracy
+> 💬 *"To become what you are not, behave as you do not."*  
+> &nbsp;&nbsp;— T.S. Eliot
 <!-- /QUOTE -->
