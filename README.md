@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"To become what you are not, behave as you do not."*  
-> &nbsp;&nbsp;— T.S. Eliot
+> 💬 *"The fewer the words, the better the prayer."*  
+> &nbsp;&nbsp;— Martin Luther
 <!-- /QUOTE -->
