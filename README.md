@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Be the change that you want to see in the world."*  
-> &nbsp;&nbsp;— Mahatma Gandhi
+> 💬 *"The moment you doubt whether you can fly, you cease for ever to be able to do it."*  
+> &nbsp;&nbsp;— James Matthew Barrie
 <!-- /QUOTE -->
