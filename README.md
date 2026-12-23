@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"The moment you doubt whether you can fly, you cease for ever to be able to do it."*  
-> &nbsp;&nbsp;— James Matthew Barrie
+> 💬 *"There is no one giant step that does it. It's a lot of little steps."*  
+> &nbsp;&nbsp;— Peter A. Cohen
 <!-- /QUOTE -->
