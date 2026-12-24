@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"There is no one giant step that does it. It's a lot of little steps."*  
-> &nbsp;&nbsp;— Peter A. Cohen
+> 💬 *"The biggest adventure you can ever take is to live the life of your dreams."*  
+> &nbsp;&nbsp;— Oprah Winfrey
 <!-- /QUOTE -->
