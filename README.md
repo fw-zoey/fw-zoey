@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"The biggest adventure you can ever take is to live the life of your dreams."*  
-> &nbsp;&nbsp;— Oprah Winfrey
+> 💬 *"The highest level of wisdom is when you not only accept but love adversity."*  
+> &nbsp;&nbsp;— Maxime Lagace
 <!-- /QUOTE -->
