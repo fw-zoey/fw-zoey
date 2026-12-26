@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"The highest level of wisdom is when you not only accept but love adversity."*  
-> &nbsp;&nbsp;— Maxime Lagace
+> 💬 *"I pay attention to every minute of the day."*  
+> &nbsp;&nbsp;— Steve Harvey
 <!-- /QUOTE -->
