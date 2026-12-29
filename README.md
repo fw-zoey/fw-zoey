@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"People tend to complicate their own lives, as if living weren't already complicated enough."*  
-> &nbsp;&nbsp;— Carlos Ruiz Zafon
+> 💬 *"The quicker you let go of old cheese, the sooner you find new cheese."*  
+> &nbsp;&nbsp;— Spencer Johnson
 <!-- /QUOTE -->
