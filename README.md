@@ -1,4 +1,4 @@
 <!-- QUOTE -->
-> 💬 *"Life is the art of drawing sufficient conclusions from insufficient premises."*  
-> &nbsp;&nbsp;— Samuel Butler
+> 💬 *"When the time is gone, you can never get it back."*  
+> &nbsp;&nbsp;— Stephen King
 <!-- /QUOTE -->
